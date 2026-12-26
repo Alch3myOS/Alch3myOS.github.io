@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alch3myos.github.io/sitemap.xml

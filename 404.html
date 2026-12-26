@@ -3,53 +3,62 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Not found - Alch3myOS</title>
-<meta name="description" content="Page not found.">
-<meta property="og:title" content="Not found - Alch3myOS">
-<meta property="og:description" content="Page not found.">
+<title>Lost in the lab - Alch3myOS</title>
+<meta name="description" content="That page doesn&#x27;t exist.">
+<meta property="og:title" content="Lost in the lab - Alch3myOS">
+<meta property="og:description" content="That page doesn&#x27;t exist.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Alch3myOS">
 <meta property="og:url" content="https://alch3myos.github.io/404.html">
 <meta property="og:image" content="https://alch3myos.github.io/og-card.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Alch3myOS: Your Pixel, transmuted.">
+<meta property="og:image:alt" content="Alch3myOS: Your phone, transmuted.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://alch3myos.github.io/og-card.jpg">
 <meta name="theme-color" content="#04080a" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f3fbf7" media="(prefers-color-scheme: light)">
 <meta name="color-scheme" content="dark light">
+<link rel="canonical" href="https://alch3myos.github.io/404.html">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Orbitron:wght@500;700;900&display=swap">
 <script>(function(d){d.classList.add("js");try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")d.dataset.theme=t}catch(e){}setTimeout(function(){if(!window.alch3myReady)d.classList.remove("js")},2500)})(document.documentElement)</script>
-<link rel="stylesheet" href="style.css?v=16">
+<link rel="stylesheet" href="style.css?v=26">
 </head>
 <body>
+<a class="skip" href="#main">Skip to the page</a>
 <header class="nav"><div class="wrap">
   <a class="brand" href="./"><img src="logo.png" alt="" width="34" height="34"><span>ALCH<b>3</b>MYOS</span></a>
-  <nav>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu"><i></i><span>Menu</span></button>
+  <nav id="menu">
     <a href="./">Home</a>
     <a href="downloads.html">Downloads</a>
+    <a href="whats-new.html">What's new</a>
+    <a href="looks.html">Looks</a>
     <a href="changelog.html">Changelog</a>
+    <a href="maintain.html">Maintainers</a>
     <a href="./#faq">FAQ</a>
     <a data-link="telegram" href="https://t.me/Alch3myDiscussion">Telegram</a>
   </nav>
   <button class="theme-toggle" type="button" aria-label="Colour theme: automatic" title="Colour theme: automatic"></button>
 </div></header>
-<main>
+<main id="main">
 
-<section class="hero"><div class="bg" aria-hidden="true"></div><canvas id="bubbles" aria-hidden="true"></canvas><div class="wrap">
+<section class="hero"><div class="bg" aria-hidden="true"></div><div class="wrap">
   <h1>LOST IN THE <span class="neon">LAB</span></h1>
-  <p class="lead">That page doesn't exist. Try the <a href="./">home page</a> or <a href="downloads.html">downloads</a>.</p>
+  <p class="lead">That page doesn't exist. Try one of these.</p>
+  <div class="actions"><a class="btn primary" href="./">Home</a><a class="btn" href="downloads.html">Downloads</a><a class="btn" href="looks.html">Looks</a></div>
 </div></section>
 </main>
 <footer><div class="wrap">
   <a class="brand" href="./"><img src="logo.png" alt="" width="28" height="28"><span>ALCH<b>3</b>MYOS</span></a>
-  <span>&copy; <span data-year></span> Alch3myOS. Not affiliated with Google.</span>
+  <span>&copy; <span data-year>2026</span> Alch3myOS. Not affiliated with Google or any phone maker.</span>
   <nav>
+    <a href="maintain.html">Become a maintainer</a>
+    <a href="credits.html">Credits</a>
     <a href="changelog.html">Changelog</a>
     <a href="./#faq">FAQ</a>
     <a data-link="telegram" href="https://t.me/Alch3myDiscussion">Telegram</a>
@@ -61,13 +70,13 @@
 // ---- site settings: links, devices, OTA feed. Keep this block the same on every page. ----
 const SITE = {
   "name": "Alch3myOS",
-  "version": "1.1",
   "android": "Android 17",
   "ota": {
     "builds": "https://raw.githubusercontent.com/Alch3myOS/OTA/refs/heads/17/builds/gapps/{device}.json",
     "changelog": "https://raw.githubusercontent.com/Alch3myOS/OTA/17/changelogs/{device}.txt",
     "source": "https://raw.githubusercontent.com/Alch3myOS/OTA/17/changelogs/source.txt",
-    "instructions": "https://raw.githubusercontent.com/Alch3myOS/OTA/17/instructions/{device}.md"
+    "instructions": "https://raw.githubusercontent.com/Alch3myOS/OTA/17/instructions/{device}.md",
+    "phones": "https://raw.githubusercontent.com/Alch3myOS/OTA/17/tools/release.conf"
   },
   "links": {
     "telegram": "https://t.me/Alch3myDiscussion",
@@ -96,19 +105,19 @@ const SITE = {
     {
       "codename": "frankel",
       "name": "Pixel 10",
-      "maintainer": "",
+      "maintainer": "Libra420T",
       "series": "Pixel 10"
     },
     {
       "codename": "blazer",
       "name": "Pixel 10 Pro",
-      "maintainer": "",
+      "maintainer": "Libra420T",
       "series": "Pixel 10"
     },
     {
       "codename": "mustang",
       "name": "Pixel 10 Pro XL",
-      "maintainer": "",
+      "maintainer": "Libra420T",
       "series": "Pixel 10"
     },
     {
@@ -159,18 +168,27 @@ const SITE = {
       "maintainer": "Libra420T",
       "series": "Pixel 8"
     }
-  ]
+  ],
+  "apply": {
+    "github": "https://github.com/Alch3myOS/OTA",
+    "send": ""
+  }
 };
 
-// Alch3myOS site script (built into every page). Downloads come from the OTA repo, the same
-// JSON the on-device Updater reads, so releases appear here without editing the site.
+// Alch3myOS site script, shared by every page. Builds, changelogs and flashing instructions come from the
+// OTA repo, the same files the phone's Updater reads, so releases appear here without editing the site.
 window.alch3myReady = true;
 document.documentElement.classList.add("js");
-(async function () {
+const A3 = (() => {
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const site = SITE, params = new URLSearchParams(location.search);
+  const keep = {
+    get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+    set(k, v) { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch (e) {} },
+  };
 
   // ---- colour theme: follows the phone/PC setting; the button cycles auto -> light -> dark ----
   const tbtn = $(".theme-toggle");
@@ -181,290 +199,296 @@ document.documentElement.classList.add("js");
       dark: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg>',
     };
     const names = { auto: "automatic", light: "light", dark: "dark" };
-    let mode = "auto";
-    try { const t = localStorage.getItem("theme"); if (t === "light" || t === "dark") mode = t; } catch (e) {}
+    const t = keep.get("theme");
+    let mode = t === "light" || t === "dark" ? t : "auto";
     const apply = () => {
       if (mode === "auto") delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = mode;
       tbtn.innerHTML = icons[mode];
-      tbtn.title = tbtn.ariaLabel = `Colour theme: ${names[mode]}`;
-      tbtn.setAttribute("aria-label", `Colour theme: ${names[mode]}`);
+      tbtn.title = `Colour theme: ${names[mode]}`;
+      tbtn.setAttribute("aria-label", tbtn.title);
     };
-    tbtn.addEventListener("click", () => {
-      mode = { auto: "light", light: "dark", dark: "auto" }[mode];
-      try { mode === "auto" ? localStorage.removeItem("theme") : localStorage.setItem("theme", mode); } catch (e) {}
-      apply();
-    });
+    tbtn.addEventListener("click", () => { mode = { auto: "light", light: "dark", dark: "auto" }[mode]; keep.set("theme", mode === "auto" ? null : mode); apply(); });
     apply();
+  }
+
+  // ---- the menu button on small screens ----
+  const mbtn = $(".menu-toggle"), nav = $("header.nav");
+  if (mbtn && nav) {
+    const open = (on) => { nav.classList.toggle("open", on); mbtn.setAttribute("aria-expanded", String(on)); };
+    mbtn.addEventListener("click", () => open(!nav.classList.contains("open")));
+    $$("nav a", nav).forEach((a) => a.addEventListener("click", () => open(false)));
+    document.addEventListener("click", (e) => { if (!nav.contains(e.target)) open(false); });
+    addEventListener("keydown", (e) => { if (e.key === "Escape" && nav.classList.contains("open")) { open(false); mbtn.focus(); } });
   }
 
   // ---- reveal on scroll ----
   const io = "IntersectionObserver" in window && !calm
-    ? new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .12 })
+    ? new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .08 })
     : null;
-  const reveal = (root = document) => $$(".reveal", root).forEach((el) => (io ? io.observe(el) : el.classList.add("in")));
+  const reveal = (root = document) => $$(".reveal:not(.in)", root).forEach((el) => (io ? io.observe(el) : el.classList.add("in")));
   reveal();
 
-  // ---- hero bubbles (flask fizz) ----
-  const cv = $("#bubbles");
-  if (cv && !calm) {
-    const ctx = cv.getContext("2d");
-    const cols = ["43,255,154", "53,227,255", "255,79,216"];
-    let W, H, dots = [];
-    const size = () => {
-      W = cv.width = cv.offsetWidth * devicePixelRatio; H = cv.height = cv.offsetHeight * devicePixelRatio;
-      dots = Array.from({ length: Math.min(70, Math.round(W / 22)) }, () => spawn(true));
-    };
-    const spawn = (any) => ({
-      x: Math.random() * W, y: any ? Math.random() * H : H + 20, r: (Math.random() * 3 + 1) * devicePixelRatio,
-      v: (Math.random() * .6 + .25) * devicePixelRatio, w: Math.random() * Math.PI * 2,
-      c: cols[Math.random() < .7 ? 0 : Math.random() < .5 ? 1 : 2], a: Math.random() * .5 + .25,
-    });
-    const tick = () => {
-      ctx.clearRect(0, 0, W, H);
-      for (const d of dots) {
-        d.y -= d.v; d.w += .02; d.x += Math.sin(d.w) * .35 * devicePixelRatio;
-        if (d.y < -20) Object.assign(d, spawn(false));
-        ctx.beginPath(); ctx.arc(d.x, d.y, d.r, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(${d.c},${d.a})`; ctx.shadowColor = `rgba(${d.c},.9)`; ctx.shadowBlur = 12 * devicePixelRatio; ctx.fill();
-      }
-      requestAnimationFrame(tick);
-    };
-    addEventListener("resize", size); size(); tick();
-  }
-
-  // ---- UI customizations: each tab plays its part of the screen recording, or a set of screenshots ----
-  const tabs = $$(".tab");
-  const phone = $(".phone");
-  if (tabs.length && phone) {
-    const vid = $("video.media", phone);
-    const imgs = $$("img.media", phone);
-    const chip = $(".style-chip", phone);
-    let i = 0, timer = null, slideTimer = null, auto = !calm, seg = null;
-    if (vid) {
-      vid.loop = false; vid.autoplay = false; vid.pause();
-      const watch = () => {
-        if (seg && vid.readyState >= 1 && !vid.seeking && (vid.currentTime >= seg[1] || vid.currentTime < seg[0] - .25 || vid.ended)) vid.currentTime = seg[0];
-        requestAnimationFrame(watch);
-      };
-      requestAnimationFrame(watch);
-    }
-    const showMedia = (el) => [vid, ...imgs].forEach((m) => m && m.classList.toggle("on", m === el));
-    const show = (n, byUser) => {
-      i = (n + tabs.length) % tabs.length;
-      const t = tabs[i];
-      clearInterval(slideTimer); clearTimeout(timer);
-      seg = t.dataset.video ? t.dataset.video.split("-").map(Number) : null;
-      const slides = (t.dataset.slides || "").split(",").filter(Boolean).map((s) => s.split("|"));
-      let dur = 5;
-      if (seg && vid) {
-        showMedia(vid); if (chip) chip.classList.remove("on");
-        const jump = () => { try { vid.currentTime = seg[0]; } catch (e) {} };
-        if (vid.readyState >= 1) jump(); else vid.addEventListener("loadedmetadata", jump, { once: true });
-        if (!calm || byUser) vid.play().catch(() => {});
-        dur = Math.max(5, (seg[1] - seg[0]) * 2);
-      } else if (slides.length) {
-        if (vid) vid.pause();
-        let k = 0;
-        const step = () => {
-          const [key, label] = slides[k % slides.length];
-          showMedia(imgs.find((m) => m.dataset.key === key));
-          if (chip) { chip.textContent = label || ""; chip.classList.toggle("on", !!label); }
-          k++;
-        };
-        step();
-        if (slides.length > 1 && (!calm || byUser)) slideTimer = setInterval(step, 2400);
-        dur = Math.max(5, slides.length * 2.4);
-      }
-      tabs.forEach((x, k) => {
-        x.setAttribute("aria-selected", k === i ? "true" : "false");
-        x.classList.toggle("auto", auto && !byUser);
-        x.style.setProperty("--dur", dur + "s");
-        const bar = $(".bar i", x); if (bar) { bar.style.animation = "none"; bar.offsetWidth; bar.style.animation = ""; }
-      });
-      if (auto && !byUser) timer = setTimeout(() => show(i + 1), dur * 1000);
-      const desc = $(".tab-desc");
-      if (desc) desc.innerHTML = $("span", t).innerHTML;
-      if (byUser && matchMedia("(max-width: 860px)").matches) t.scrollIntoView({ block: "nearest", inline: "center", behavior: calm ? "auto" : "smooth" });
-    };
-    tabs.forEach((t, k) => t.addEventListener("click", () => { auto = false; show(k, true); }));
-    show(0);
-  }
-
-  // ---- count-up numbers (ArcaniumUI section) ----
-  const counters = $$("[data-count]");
-  const countUp = (el) => {
-    const to = +el.dataset.count, t0 = performance.now(), d = 1100;
-    const f = (t) => { const p = Math.min(1, (t - t0) / d); el.textContent = Math.round(to * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(f); };
-    requestAnimationFrame(f);
-  };
-  if (!calm && "IntersectionObserver" in window) {
-    const cio = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { countUp(e.target); cio.unobserve(e.target); } }), { threshold: .6 });
-    counters.forEach((el) => { el.textContent = "0"; cio.observe(el); });
-  }
-
-  // ---- gallery videos only play while on screen ----
-  const gvids = $$(".gallery video");
-  if (calm) gvids.forEach((v) => { v.autoplay = false; v.pause(); });
-  else if (gvids.length && "IntersectionObserver" in window) {
-    const vio = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) e.target.play().catch(() => {}); else e.target.pause(); }), { threshold: .4 });
-    gvids.forEach((v) => vio.observe(v));
-  }
-
-  // ---- tap a screenshot (or the recording) to enlarge it ----
-  const lb = document.createElement("div"); lb.className = "lightbox";
-  lb.innerHTML = "<img alt=''><video muted loop playsinline controls></video>"; document.body.appendChild(lb);
-  const lbImg = $("img", lb), lbVid = $("video", lb);
-  document.addEventListener("click", (e) => {
-    const b = e.target.closest(".shot"); if (!b) return;
-    if (b.dataset.video) { lbImg.hidden = true; lbVid.hidden = false; lbVid.src = b.dataset.video; lbVid.play().catch(() => {}); }
-    else { lbVid.hidden = true; lbVid.pause(); lbImg.hidden = false; lbImg.src = b.dataset.full; }
-    lb.classList.add("open");
-  });
-  const closeLb = () => { lb.classList.remove("open"); lbVid.pause(); };
-  lb.addEventListener("click", (e) => { if (e.target !== lbVid) closeLb(); });
-  addEventListener("keydown", (e) => e.key === "Escape" && closeLb());
-
-  // ---- site.json ----
-  const site = SITE;
-
+  // ---- links and names from the SITE block ----
   $$("[data-link]").forEach((a) => { const h = site.links[a.dataset.link]; if (h) a.href = h; else a.remove(); });
-  $$("[data-version]").forEach((el) => (el.textContent = site.version));
   $$("[data-android]").forEach((el) => (el.textContent = site.android));
-  $$("[data-device-count]").forEach((el) => (el.textContent = site.devices.length));
   $$("[data-year]").forEach((el) => (el.textContent = new Date().getFullYear()));
 
-  // ---- changelog page: every release, newest first, from the OTA repo ----
-  // Two views, each with its own link (the Telegram release post's buttons use them):
-  //   changelog.html?view=source      the source changelog (changelogs/source.txt); also the default
-  //   changelog.html?device=grizzly   one phone's changelog: its own changes, the release's source changes folded
-  const cl = $("#changelog-list");
-  if (cl) {
-    const params = new URLSearchParams(location.search);
-    const otaBase0 = params.get("ota");
-    const otaFile = (f) => otaBase0 ? otaBase0.replace(/\/$/, "") + "/changelogs/" + f
-      : site.ota.changelog.replace("{device}.txt", f).replace("{device}", f.replace(/\.txt$/, ""));
-    const parse = (txt) => {
-      const L = txt.replace(/\r/g, "").split("\n"), out = [];
-      let cur = null;
-      for (let i = 0; i < L.length; i++) {
-        if (L[i].trim() && /^=+\s*$/.test(L[i + 1] || "")) { cur = { head: L[i].trim(), lines: [] }; out.push(cur); i++; continue; }
-        if (cur) cur.lines.push(L[i]);
-      }
-      return out;
-    };
-    const get = async (f) => {
-      try { const r = await fetch(otaFile(f), { cache: "no-cache" }); return r.ok ? parse(await r.text()) : []; }
-      catch (e) { return []; }
-    };
-    const [srcList, ...lists] = await Promise.all([get("source.txt"), ...site.devices.map((d) => get(d.codename + ".txt"))]);
-    // An entry is "Source changes:" (the same for every phone that release) and "Device changes:"
-    // (that phone's own). One card per release: the source changes once, then each phone's.
-    const sections = (lines) => {
-      const s = { source: [], device: [], other: [] }; let cur = "other";
-      for (const l of lines) {
-        const h = l.trim().toLowerCase();
-        if (h === "source changes:") cur = "source";
-        else if (h === "device changes:") cur = "device";
-        else if (l.trim()) s[cur].push(l);
-      }
-      return s;
-    };
-    const byHead = new Map();
-    lists.forEach((entries, k) => entries.forEach((e, n) => {
-      const s = sections(e.lines);
-      const key = (e.head + "\n" + s.source.join("\n") + "\n" + s.other.join("\n")).toLowerCase();
-      if (!byHead.has(key)) byHead.set(key, { head: e.head, source: s.source, other: s.other, perDevice: [], devices: [], order: n });
-      const g = byHead.get(key);
-      g.devices.push(site.devices[k]);
-      if (s.device.length) g.perDevice.push({ d: site.devices[k], lines: s.device });
-    }));
-    const when = (h) => { const t = Date.parse(h.split(" - ")[0].replace(/(\d+)(st|nd|rd|th)/, "$1")); return isNaN(t) ? null : t; };
-    const newest = (a, b) => (when(b.head) ?? -b.order) - (when(a.head) ?? -a.order);
-    const entries = [...byHead.values()].sort(newest);
-    // the source changelog: source.txt, plus each release it doesn't have (older notes written before the
-    // source/device split are release-wide, so they count as source)
-    const srcHeads = new Set(srcList.map((e) => e.head));
-    const srcEntries = [...srcList.map((e, n) => ({ head: e.head, lines: e.lines.filter((l) => l.trim()), order: n })),
-      ...entries.filter((e) => !srcHeads.has(e.head) && (e.source.length || e.other.length))
-        .map((e) => ({ head: e.head, lines: e.source.concat(e.other), order: e.order }))].sort(newest);
-    const phonesFor = (head) => [...new Set(entries.filter((e) => e.head === head).flatMap((e) => e.devices))];
+  // ---- copy buttons ----
+  const copy = async (text) => {
+    try { await navigator.clipboard.writeText(text); return true; } catch (e) {}
+    const t = document.createElement("textarea"); t.value = text; t.style.cssText = "position:fixed;opacity:0"; document.body.appendChild(t); t.select();
+    let ok = false; try { ok = document.execCommand("copy"); } catch (e) {} t.remove(); return ok;
+  };
+  document.addEventListener("click", async (e) => {
+    const b = e.target.closest("[data-copy]"); if (!b) return;
+    const was = b.dataset.was || (b.dataset.was = b.innerHTML);
+    b.textContent = await copy(b.dataset.copy) ? (b.dataset.done || "Copied") : "Couldn't copy";
+    clearTimeout(b.t); b.t = setTimeout(() => (b.innerHTML = was), 2200);
+  });
 
-    const body = (lines) => {
-      let html = "", open = false;
-      const close = () => { if (open) { html += "</ul>"; open = false; } };
-      for (const raw of lines) {
-        const l = raw.trim();
-        if (!l) { close(); continue; }
-        const m = l.match(/^(--|•|-|\*)\s*(.*)$/);
-        if (m) { if (!open) { html += "<ul>"; open = true; } html += `<li${m[1] === "--" ? ' class="sub"' : ""}>${esc(m[2])}</li>`; }
-        else { close(); html += `<p>${esc(l)}</p>`; }
-      }
-      close();
-      return html;
-    };
-    const card = (head, inner, phones) => {
-      const [date, ...rest] = head.split(" - ");
-      const title = rest.length ? rest.join(" - ") : head;
-      return `<article class="cl-entry reveal">
-        <header><h3>${esc(title)}</h3>${rest.length ? `<time>${esc(date)}</time>` : ""}<div class="cl-tags">${
-          phones.map((d) => `<span>${esc(d.name)}</span>`).join("")}</div></header>
-        <div class="cl-body">${inner}</div></article>`;
-    };
-    const none = (msg) => `<div class="card cl-empty reveal"><h3>Nothing here yet</h3><p>${msg}</p></div>`;
-    const views = {
-      source: () => srcEntries.length ? srcEntries.map((e) => card(e.head, body(e.lines), phonesFor(e.head))).join("")
-        : none("No source changes published yet."),
-      device: (code) => {
-        const d = site.devices.find((x) => x.codename === code);
-        if (!d) return none("Pick a phone above.");
-        const mine = entries.filter((e) => e.devices.some((x) => x.codename === code));
-        if (!mine.length) return none(`No release notes for the ${esc(d.name)} yet. They show up here with its first build.`);
-        return mine.map((e) => {
-          const own = e.perDevice.find((x) => x.d.codename === code);
-          return card(e.head, (own ? `<h4 class="cl-sec">${esc(d.name)} changes</h4>${body(own.lines)}`
-            : `<p class="muted">No ${esc(d.name)}-only changes in this release.</p>`) + body(e.other) +
-            (e.source.length ? `<details class="cl-src"><summary>Source changes in this release (${e.source.length})</summary>${body(e.source)}</details>` : ""), [d]);
-        }).join("");
-      },
-    };
-
-    const bar = $(".cl-filter");
-    const groups = [...new Set(site.devices.map((d) => d.series || "Devices"))];
-    bar.innerHTML = `<div class="cl-views" role="group" aria-label="Changelog">
-        <button type="button" data-view="source">Source changelog</button>
-        <button type="button" data-view="device">Device changelog</button></div>
-      <select id="cl-device" aria-label="Phone"><option value="">Pick a phone</option>${groups.map((g) => `
-        <optgroup label="${esc(g)} series">${site.devices.filter((d) => (d.series || "Devices") === g)
-          .map((d) => `<option value="${esc(d.codename)}">${esc(d.name)}</option>`).join("")}</optgroup>`).join("")}
-      </select>`;
-    const sel = $("#cl-device", bar);
-    const show = (view, code, push) => {
-      if (view === "device" && !code) code = sel.value || (entries[0]?.devices[0]?.codename ?? site.devices[0].codename);
-      $$(".cl-views button", bar).forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.view === view)));
-      sel.hidden = view !== "device";
-      if (code) sel.value = code;
-      cl.innerHTML = view === "device" ? views.device(code) : views[view]();
-      reveal(cl);
-      if (push) {
-        const q = new URLSearchParams();
-        if (view === "source") q.set("view", "source");
-        if (view === "device") q.set("device", code);
-        if (otaBase0) q.set("ota", otaBase0);
-        history.replaceState(null, "", location.pathname + (q.toString() ? "?" + q : ""));
-      }
-    };
-    $$(".cl-views button", bar).forEach((b) => b.addEventListener("click", () => show(b.dataset.view, null, true)));
-    sel.addEventListener("change", () => show("device", sel.value, true));
-    const startDev = params.get("device");
-    show(startDev && site.devices.some((d) => d.codename === startDev) ? "device" : "source", startDev, false);
-  }
-
-  const otaBase = new URLSearchParams(location.search).get("ota");   // ?ota=<url> previews a local OTA checkout
+  // ---- the OTA feed; ?ota=<url> previews a local OTA checkout ----
+  const otaBase = params.get("ota");
+  const otaQ = otaBase ? "&ota=" + encodeURIComponent(otaBase) : "";
   const url = (kind, device) => otaBase
-    ? otaBase.replace(/\/$/, "") + ({ builds: `/builds/gapps/${device}.json`, changelog: `/changelogs/${device}.txt`,
-                                       instructions: `/instructions/${device}.md` })[kind]
+    ? otaBase.replace(/\/$/, "") + ({ builds: `/builds/gapps/${device}.json`, changelog: `/changelogs/${device}.txt`, instructions: `/instructions/${device}.md` })[kind]
     : site.ota[kind].replace("{device}", device);
-  // the little Markdown the install instructions use: headings, numbered steps, code blocks, links, bold
+  /** The text of a file, "" when there is none; throws when it couldn't be asked for. */
+  const text = async (u) => { const r = await fetch(u, { cache: "no-cache" }); if (r.status === 404) return ""; if (!r.ok) throw new Error(r.status); return r.text(); };
+  const asked = {};
+  /** {state: "ready", build} | {state: "none"} | {state: "offline"} */
+  const build = (code) => asked[code] || (asked[code] = (async () => {
+    try { const t = await text(url("builds", code)); const b = t ? (JSON.parse(t).response || [])[0] : null; return b ? { state: "ready", build: b } : { state: "none" }; }
+    catch (e) { delete asked[code]; return { state: "offline" }; }
+  })());
+  const builds = async () => { await phones; const out = {}; for (let more; (more = site.devices.filter((d) => !out[d.codename])).length;) await Promise.all(more.map(async (d) => { out[d.codename] = await build(d.codename); })); return out; };
+
+  // ---- phones: any brand. The list built into the page, plus every MODEL_<device>= in the OTA repo's
+  // tools/release.conf, so a new phone shows up here once its maintainer is in that file. ----
+  const BRANDS = [[/^pixel\b/i, "Google"], [/^(samsung|galaxy)\b/i, "Samsung"], [/^(xiaomi|redmi|poco|mi)\b/i, "Xiaomi"], [/^oneplus\b/i, "OnePlus"], [/^(nothing|cmf)\b/i, "Nothing"],
+    [/^(motorola|moto)\b/i, "Motorola"], [/^(sony|xperia)\b/i, "Sony"], [/^(asus|rog|zenfone)\b/i, "ASUS"], [/^realme\b/i, "realme"], [/^oppo\b/i, "OPPO"], [/^(vivo|iqoo)\b/i, "vivo"], [/^(huawei|honor)\b/i, "HONOR"]];
+  const brandOf = (name) => (BRANDS.find(([re]) => re.test(name)) || [0, String(name).trim().split(/\s+/)[0]])[1];
+  const tidy = (d) => {
+    d.brand = d.brand || brandOf(d.name);
+    d.series = d.series || (/^Pixel \d+/.exec(d.name) || [])[0] || d.brand;
+    d.short = d.name.replace(new RegExp(`^${d.brand.replace(/\W/g, "\\$&")}\\s+`, "i"), "").replace(/^(Pixel|Galaxy)\s+/i, "") || d.name;
+    return d;
+  };
+  const addPhones = (conf) => {
+    const all = {};
+    for (const l of conf.split("\n")) { const m = /^\s*(MODEL|MAINTAINER|BRAND|SERIES|IDS|LOOK)_([\w.-]+)\s*=\s*(.*)$/.exec(l); if (m) (all[m[2]] = all[m[2]] || {})[m[1]] = m[3].replace(m[1] === "LOOK" ? /\s+#(?![0-9a-f]{6}).*$/i : /\s+#.*$/, "").trim().replace(/^(["'])(.*)\1$/, "$2"); }
+    for (const [codename, c] of Object.entries(all)) {
+      if (!c.MODEL) continue;
+      let d = site.devices.find((x) => x.codename === codename);
+      if (!d) site.devices.push(d = { codename, name: c.MODEL, maintainer: "" });
+      if (c.MAINTAINER) d.maintainer = c.MAINTAINER;
+      if (c.BRAND) d.brand = c.BRAND;
+      if (c.SERIES) d.series = c.SERIES;
+      if (c.IDS) d.ids = c.IDS.split(/[\s,]+/);
+      if (c.LOOK) d.look = c.LOOK;
+      tidy(d);
+    }
+  };
+  site.devices.forEach(tidy);
+  /** Done once the list is as full as it gets: at once when it was read in the last ten minutes. */
+  const phones = (async () => {
+    const from = otaBase ? otaBase.replace(/\/$/, "") + "/tools/release.conf" : site.ota.phones; if (!from) return;
+    let old = null; try { old = otaBase ? null : JSON.parse(keep.get("a3-phones")); } catch (e) {}
+    if (old && old.conf) addPhones(old.conf);
+    const now = text(from).then((t) => { if (!/^\s*MODEL_/m.test(t)) return; addPhones(t); if (!otaBase) keep.set("a3-phones", JSON.stringify({ at: Date.now(), conf: t.split("\n").filter((l) => /^\s*(MODEL|MAINTAINER|BRAND|SERIES|IDS|LOOK)_/.test(l)).join("\n") })); }).catch(() => {});
+    if (!old || Date.now() - old.at > 6e5) await Promise.race([now, new Promise((r) => setTimeout(r, 2500))]);
+  })();
+  const phone = (code) => site.devices.find((d) => d.codename === code) || null;
+  const seriesOf = (list = site.devices) => [...new Set(list.map((d) => d.series))];
+  /** "Pixel 11" is a series, "Xiaomi" is a brand. */
+  const seriesName = (s) => (/\d/.test(s) ? s + " series" : s);
+
+  // ---- phones, drawn from LOOK_<device>. 1 unit = 1 mm, measured from the top left of the back. ----
+  const SHAPES = ["bar", "visor", "pill", "column", "duo", "stack", "square", "round", "circle", "wide"];
+  // metal, band, glass: left,top,right,bottom  lens, light, dot: x,y,radius  tele: x,y,width,height  colour: name#top-bottom/metal
+  const PIXELS = {
+    cubs: "72x152.8 metal:3.8,13.2,67.8,36.9 glass:4.9,14.2,66.7,35.9 lens:15.2,25.1,3.7,.42 lens:30.4,25.1,3.9,.6 tele:43.4,25.1,4,5.4 light:57.3,25.1,3.1 Hibiscus#e9297e-b00053/f2539b Frost#c6c7d9-a5a6c3/b9bbdc Pistachio#b3b17f-949262/b8b585 Obsidian#454948-323634/6a6d6e",
+    grizzly: "72x152.7 shiny mark:metal metal:3.5,13.6,68.5,37.9 glass:4.7,14.8,67.3,36.7 lens:13.7,25.7,3.6,.5 lens:29.1,25.7,6.2 lens:43.7,25.7,4.5,.66 light:56.9,25.7,3.1 Fog#e2e8e4-afbfb4/e4e8e5 Canyon#feb5a4-c87064/efcfa9 Olive#a5a992-6b6f56/d8d3bb Obsidian#4a4e4d-282a29/565b59",
+    kodiak: "76.5x162.7 shiny mark:metal metal:3.7,14.3,72.8,40.1 glass:4.9,15.5,71.6,38.9 lens:14.3,27.2,3.8,.5 lens:30.8,27.2,6.6 lens:46.2,27.2,4.8,.66 light:60.5,27.2,3.3 Canyon#feb5a4-c87064/efcfa9 Fog#e2e8e4-afbfb4/e4e8e5 Olive#a5a992-6b6f56/d8d3bb Obsidian#4a4e4d-282a29/565b59",
+    frankel: "72x152.8 metal:3.4,13.4,68.6,36.5 glass:4.2,14.3,51.6,35.6 lens:14.4,25,3.4,.5 lens:32.2,25,4.4,.6 tele:44.6,25,3.8,4.6 light:60.4,25,3 Indigo#5f90df-2f67bd/5b8fe6 Lemongrass#e9fdb9-d9ea9f/d9dcc0 Frost#e6ecfb-d3daeb/c3cbe0 Obsidian#5a5e5e-3a3e3e/7d8080",
+    blazer: "72x152.8 shiny mark:chrome metal:3.4,14.2,68.8,37.4 glass:4.2,15.1,52.4,36.5 lens:12.9,25.8,3.8,.5 lens:28.8,25.8,5.6 tele:42.8,25.8,4,5.4 light:59.3,21.3,3.1 dot:59.3,30.4,3.1,808184 Moonstone#a4aab8-717786/b7bcca Jade#e8f1de-c0cdb1/e6dacb Porcelain#f7f4ef-e9dfd6/e6ddd0 Obsidian#5e6464-2d3333/7b8080",
+    mustang: "76.6x162.8 shiny mark:chrome metal:3.6,14.1,73,37.5 glass:4.5,15,56.8,36.6 lens:14.4,25.7,3.9,.5 lens:30.2,25.7,5.7 tele:44.2,25.7,4.2,5.6 light:63.2,21.2,3.1 dot:63.2,30.4,3.1,96968f Jade#e8f1de-c0cdb1/e6dacb Moonstone#a4aab8-717786/b7bcca Porcelain#f7f4ef-e9dfd6/e6ddd0 Obsidian#5e6464-2d3333/7b8080",
+    stallion: "73x153.9 corner:14 glass:7,11.9,37.7,31.5 lens:15.7,21.7,3.2,.5 lens:29,21.7,3.3,.62 light:46.1,21.7,3 Berry#ff5964-fb525e/f0485a Lavender#839ff5-7d9af0/7b95e6 Fog#dce3dc-d7dfd8/cbd6ce Obsidian#3b3f3e-353938/50524f",
+    tokay: "72x152.8 metal:3.6,13.6,68.6,35.2 glass:4.8,14.8,45.2,34 lens:13.6,24.4,3.8,.5 lens:29,24.4,5.3 mic:40.6,24.4 light:57.5,24.4,2.8 Peony#ffcad4-eb8f9a/e9b5b9 Wintergreen#e6f8e6-b8d1bb/c4dcc7 Porcelain#f7f4ef-dfdad4/dcd8d2 Obsidian#565656-2a2a2a/7c7c7c",
+    caiman: "72x152.8 shiny metal:2.9,14,69.2,36.3 glass:4.1,15.2,54.6,35.1 lens:12.6,25.1,3.8,.5 lens:29,25.1,5.3 tele:42.6,25.1,4.7,6.2 mic:50.1,25.1 light:60.3,20.6,2.9 dot:60.3,29.6,2.9,4c4c4b Porcelain#f8f4ee-e6e1dc/d8d3cd Rose_Quartz#ffe9f2-f4d9e2/f0c9d8 Hazel#b7bcb8-8d8f8c/c0c2bf Obsidian#454545-262626/747474",
+    komodo: "76.6x162.8 shiny metal:3.7,13.8,73.2,35.6 glass:4.9,15,57.4,34.4 lens:13.9,24.6,3.9,.5 lens:29.9,24.6,5.8 tele:42.6,24.6,4.7,6.2 mic:51.6,24.6 light:63.7,20.1,2.8 dot:63.7,29,2.8,4c4c4b Hazel#b7bcb8-8d8f8c/c0c2bf Porcelain#f8f4ee-e6e1dc/d8d3cd Rose_Quartz#ffe9f2-f4d9e2/f0c9d8 Obsidian#454545-262626/747474",
+    tegu: "73.3x154.7 corner:14 rim glass:7.4,14.9,38.4,32.7 lens:16.4,23.8,3.4,.46 lens:29.7,23.8,3.4,.68 light:46.4,23.8,2.9 Iris#aab2d9-a5add4/a4aace Peony#ff6f8c-fb6b88/ef8096 Porcelain#f0e8df-ece2d8/ded6cc Obsidian#343434-2e2e2e/4e4e4d",
+    shiba: "70.8x150.5 soft corner:11 band:11.6,33 glass:9.2,14,43,30.5 lens:17.8,22.2,3.8,.56 lens:35.1,22.2,4.7,.6 mic:52.1,22.2 light:58.6,22.2,2.7 Rose#ffe5d4-fddfcd/f1d9cd Hazel#989994-8b8c88/a5a19b Obsidian#2b2b2b-202020/7c7b78",
+    husky: "76.5x162.6 soft shiny corner:10.5 band:16.3,38.2 glass:7.7,18.7,56,35.8 lens:15.9,27.2,4.3,.5 lens:32.9,27.2,5.8 tele:47.3,27.2,4.4,5.6 light:65.3,22.4,3.3 dot:65.3,32,3.3,cbd0d8 Bay#9ecef5-94c7ee/d6e8f9 Porcelain#ece5dd-e7ded6/e0d6cc Obsidian#363636-262626/858585",
+    akita: "72.7x152.1 soft corner:13 band:13.5,31.7 glass:9.6,15.4,37.3,29.7 lens:16.6,22.5,2.9,.5 lens:30.2,22.5,3.2,.6 light:56.3,22.5,2.5 Aloe#bff8cf-b0f3c4/addfbc Bay#8fbbec-80aee2/74a3d8 Porcelain#f3efea-eee9e4/d8d0c6 Obsidian#353535-2a2a2a/6b6b6b",
+  };
+  const PAINT = ["#52637a-37455a", "#eceeef-ced2d5", "#7fa48c-557a63", "#8fb0d8-6285b0", "#cfc1ea-a896ca", "#dfa888-b9795a", "#4a4c50-2b2d30", "#eadcc0-c9b790"];
+  /** Phones without a LOOK_ line: what that brand usually makes. */
+  const GUESS = [[/^pixel [678]/i, "visor 2 soft"], [/^pixel \d+a/i, "pill 2"], [/^pixel/i, "bar 3"], [/ultra/i, "Samsung", "column 4 79x162.3 corner:3.5"], [/./, "Samsung", "column 3 corner:12"], [/ultra/i, "Xiaomi", "round 4"], [/./, "Xiaomi", "square 4"], [/\b(12|13|open)\b/i, "OnePlus", "circle 4 corner:9"], [/./, "OnePlus", "stack 3"],
+    [/./, "Nothing", "duo 2"], [/./, "Motorola", "square 4"], [/./, "Sony", "stack 3 corner:9"], [/./, "HONOR", "round 3"], [/./, "OPPO", "round 4"], [/./, "vivo", "round 4"], [/./, "realme", "round 3"], [/./, "ASUS", "square 3"]];
+  /** A camera shape with n lenses, as parts. */
+  const parts = (shape, n, W) => {
+    const P = [], at = (k, ...v) => P.push([k, v.map((x) => +x.toFixed(2))]), k = Math.min(n, 4);
+    if (shape === "bar") {
+      const y = 25.4, e = W - 3.5, g = [0, .4, .56, .7, .78][k] * W; at("metal", 3.5, y - 11.5, e, y + 11.5); at("glass", 4.5, y - 10.5, g + 3, y + 10.5);
+      const X = [[], [14], [13.6, 29], [13.4, 28.6, 42.5], [12.4, 25, 37.4, 48.8]][k]; X.forEach((x, i) => at("lens", x * W / 72, y, i === 1 ? 5.2 : 3.9)); at("light", e - 8.6, y, 3);
+    } else if (shape === "visor") {
+      const y = 23.4; at("band", y - 10.8, y + 10.8); at("glass", 8.4, y - 8.2, [0, 25, 42, 55, 58][k] * W / 72, y + 8.2);
+      [[], [16.7], [17, 34], [16.4, 31.6, 46.4], [16, 28.4, 40, 50.6]][k].forEach((x, i) => at("lens", x * W / 72, y, i === 1 ? 4.8 : 3.9)); at("light", W - 9.5, y, 2.8);
+    } else if (shape === "pill") {
+      const y = 22.4, w = [0, 18, 31, 43, 53][k]; at("glass", 7.2, y - 9.2, 7.2 + w, y + 9.2); for (let i = 0; i < k; i++) at("lens", 16 + i * 12.6, y, 3.5); at("light", 7.2 + w + 8, y, 2.7);
+    } else if (shape === "column" || shape === "duo") {
+      const d = shape === "duo", r = d ? 7.4 : 6.6, x = d ? 15.4 : 14.2, y = d ? 14.8 : 14, c = d ? 2 : Math.min(k, 3), gap = d ? 16.9 : 18.2;
+      for (let i = 0; i < c; i++) at("eye", x, y + i * gap, r); if (!d && k > 3) { at("eye", x + 16.4, y, 4.4); at("eye", x + 16.4, y + gap, 4.4); }
+      at("light", x + (d ? 14.6 : 16.4), d ? y + 10.4 : k > 3 ? y + gap / 2 : y, 2);
+    } else if (shape === "stack") {
+      const w = 18, x = 6.6, y = 6.8; at("metal", x, y, x + w, y + w + (k - 1) * 15.6); at("glass", x + .9, y + .9, x + w - .9, y + w + (k - 1) * 15.6 - .9); for (let i = 0; i < k; i++) at("lens", x + w / 2, y + w / 2 + i * 15.6, 6); at("light", x + w + 6, y + w / 2, 2.1);
+    } else if (shape === "square") {
+      const a = 43, x = 4.2, y = 4.4, p = 12.9, q = a - p; at("metal", x, y, x + a, y + a, 13); at("glass", x + 1, y + 1, x + a - 1, y + a - 1, 12);
+      [[p, p], [q, p], [p, q], [q, q]].slice(0, k).forEach(([i, j]) => at("lens", x + i, y + j, 6.2)); if (k < 4) at("light", x + q, y + q, 2.6); else at("light", x + a / 2, y + a / 2, 1.3);
+    } else if (shape === "round" || shape === "circle") {
+      const c = shape === "circle", r = c ? 24.6 : 26, x = c ? 29.4 : W / 2, y = c ? 32 : 34, s = r * .4; at("metal", x - r, y - r, x + r, y + r); at("glass", x - r + 1.3, y - r + 1.3, x + r - 1.3, y + r - 1.3);
+      (k > 3 ? [[-1, -1], [1, -1], [-1, 1], [1, 1]] : k > 2 ? [[0, -1.2], [-1.08, .72], [1.08, .72]] : k > 1 ? [[-1.1, 0], [1.1, 0]] : [[0, 0]]).forEach(([i, j]) => at("lens", x + s * i, y + s * j, k > 1 ? r * .27 : r * .45)); at("light", c ? x + r + 6 : x + r * .92 + 5, c ? y - r * .55 : y - r * .86, 2);
+    } else {
+      at("metal", 4.6, 5, W - 4.6, 39.5, 12); if (k > 0) at("eye", 15.4, 14, 6.7); if (k > 1) at("eye", 15.4, 30.6, 6.7); if (k > 2) at("eye", 31.6, 22.2, 6.7); if (k > 3) at("eye", 46.4, 22.2, 4.8); at("light", W - 12.6, 13, 2.3);
+    }
+    return P;
+  };
+  const seedOf = (s) => [...s].reduce((n, c) => (n * 31 + c.charCodeAt(0)) >>> 0, 7), KINDS = { metal: 4, glass: 4, band: 2, lens: 3, eye: 3, tele: 2, mic: 2, light: 3, dot: 3 };
+  const lookOf = (d) => {
+    const name = d.name || "", g = GUESS.find((x) => x[0].test(name) && (x.length < 3 || x[1] === d.brand)), big = /\b(XL|Ultra|Max|Plus)\b/i.test(name) || /\bpixel \d Pro$/i.test(name);
+    const o = { shape: "square", n: 3, w: big ? 76.5 : 72, h: big ? 162.5 : 153, corner: 13, parts: [], colours: [] };
+    for (const src of [g && g[g.length - 1], d.look || PIXELS[d.codename]]) for (const t of (src || "").split(/[\s;]+/)) {
+      let m; const low = t.toLowerCase();
+      if (SHAPES.includes(low)) { o.shape = low; o.parts = []; }
+      else if (/^[1-5]$/.test(t)) o.n = +t;
+      else if ((m = /^(\d{2,3}(?:\.\d+)?)x(\d{2,3}(?:\.\d+)?)$/.exec(low))) { const a = +m[1], b = +m[2], w = Math.min(a, b), h = Math.max(a, b); if (w > 50 && h < 200 && h / w > 1.05) { o.w = w; o.h = h; } }
+      else if ((m = /^mark:(tone|metal|chrome)$/.exec(low))) o.mark = m[1];
+      else if (/^(shiny|soft|rim)$/.test(low)) o[low] = true;
+      else if ((m = /^corner:(\d{1,2}(?:\.\d+)?)$/.exec(low))) o.corner = Math.min(+m[1], 24);
+      else if ((m = /^([a-z]+):([\da-f.,]+)$/.exec(low)) && KINDS[m[1]]) { const v = m[2].split(","); if (v.length >= KINDS[m[1]] && v.slice(0, KINDS[m[1]]).every((x) => +x >= 0 && +x < 200)) o.parts.push([m[1], v.map((x, i) => (m[1] === "dot" && i === 3 ? (/^[0-9a-f]{6}$/.test(x) ? "#" + x : 0) : +x || 0))]); }
+      else if ((m = /^([^#]*)#([0-9a-f]{6})(?:-#?([0-9a-f]{6}))?(?:\/#?([0-9a-f]{6}))?$/i.exec(t))) o.colours.push({ name: m[1].replace(/_/g, " "), top: "#" + m[2], low: "#" + (m[3] || m[2]), metal: m[4] ? "#" + m[4] : "", flat: !m[3] });
+    }
+    if (!o.parts.length) { o.parts = parts(o.shape, o.n, o.w); if (o.shape === "visor") o.soft = true; }
+    if (!o.colours.length) { const [a, b] = PAINT[seedOf(name) % PAINT.length].split("-"); o.colours.push({ name: "", top: a, low: "#" + b, metal: "" }); }
+    return o;
+  };
+  const mix = (a, b, k) => "#" + [1, 3, 5].map((i) => Math.round(parseInt(a.substr(i, 2), 16) * (1 - k) + parseInt(b.substr(i, 2), 16) * k).toString(16).padStart(2, "0")).join("");
+  const lum = (c) => (parseInt(c.substr(1, 2), 16) * .3 + parseInt(c.substr(3, 2), 16) * .59 + parseInt(c.substr(5, 2), 16) * .11) / 255;
+  let pics = 0;
+  const f1 = (x) => +x.toFixed(2), W0 = "#ffffff", K0 = "#000000";
+  const rr = (x, y, w, h, r, a) => `<rect x="${f1(x)}" y="${f1(y)}" width="${f1(w)}" height="${f1(h)}" rx="${f1(r)}" ${a}/>`;
+  const cc = (x, y, r, a) => `<circle cx="${f1(x)}" cy="${f1(y)}" r="${f1(r)}" ${a}/>`;
+  const colourOf = { get: (d) => +keep.get("a3-colour-" + d.codename) || 0, set: (d, i) => keep.set("a3-colour-" + d.codename, i ? String(i) : null) };
+  const picture = (d, colour = d.codename ? colourOf.get(d) : 0) => {
+    const o = lookOf(d), c = o.colours[colour] || o.colours[0], id = "ph" + ++pics, u = (k) => `url(#${id}${k})`, W = o.w, H = o.h, R = o.corner, X = 2, Y = 2;
+    const top = c.top, low = c.flat ? mix(c.top, K0, .1) : c.low, back = mix(top, low, .5), dark = lum(back) < .34, sh = mix(low, K0, .72), metal = c.metal || mix(back, dark ? "#a8adb3" : W0, dark ? .3 : .22);
+    const glint = o.soft ? ["#3f4552", "#1d2028", "#a9b2c6"] : ["#3d3866", "#1f1c36", "#8b85d0"];
+    const stop = (at, col, op) => `<stop offset="${at}" stop-color="${col}"${op == null ? "" : ` stop-opacity="${op}"`}/>`, line = mix(metal, K0, o.shiny ? .62 : .34), lit = mix(metal, W0, o.shiny ? .62 : .42);
+    const defs = `<linearGradient id="${id}b" x1="0" y1="0" x2="0" y2="1">${stop(0, top)}${stop(1, low)}</linearGradient>` +
+      `<linearGradient id="${id}m" x1="0" y1="0" x2="1" y2="1">${stop(0, mix(metal, W0, .3))}${stop(.55, metal)}${stop(1, mix(metal, K0, .08))}</linearGradient>` +
+      `<linearGradient id="${id}r" x1="0" y1="0" x2="0" y2="1">${stop(0, lit)}${stop(.5, metal)}${stop(1, mix(metal, K0, o.shiny ? .55 : .3))}</linearGradient>` +
+      `<linearGradient id="${id}g" x1="0" y1="0" x2="1" y2="1">${stop(0, "#1b1b1d")}${stop(.4, "#0c0c0d")}${stop(1, "#060607")}</linearGradient>` +
+      `<radialGradient id="${id}l" cx=".46" cy=".44" r=".6">${stop(0, glint[0])}${stop(.5, glint[1])}${stop(1, "#0b0b10")}</radialGradient>` +
+      `<radialGradient id="${id}w">${stop(0, "#fff7e4")}${stop(.45, "#f6f6f4")}${stop(1, "#d2d2cf")}</radialGradient>` +
+      `<linearGradient id="${id}k" x1="0" y1="0" x2="0" y2="1">${stop(.8, sh, .42)}${stop(.93, sh, .3)}${stop(1, sh, .05)}</linearGradient>` +
+      (o.parts.some(([k]) => k === "band") ? `<linearGradient id="${id}s" x1="0" y1="0" x2="1" y2="0">${(o.shiny ? [[0, .2], [.012, .7], [.028, .05], [.04, .8], [.052, .8], [.075, .22], [.11, 0], [.89, 0], [.925, .22], [.948, .8], [.96, .8], [.972, .05], [.988, .7], [1, .2]] : [[0, .06], [.03, .2], [.06, .16], [.09, 0], [.91, 0], [.94, .16], [.97, .2], [1, .06]]).map(([a, k]) => stop(a, mix(metal, o.shiny ? "#12314d" : K0, k))).join("")}</linearGradient>` : "") +
+      (o.mark === "chrome" ? `<linearGradient id="${id}n" x1="0" y1="0" x2=".8" y2="1">${stop(.1, mix(metal, W0, .5))}${stop(.5, mix(metal, W0, .15))}${stop(.62, mix(metal, K0, .55))}${stop(1, mix(metal, K0, .35))}</linearGradient>` : "") +
+      (o.soft ? `<linearGradient id="${id}e" x1="0" y1="0" x2="1" y2="0">${[[0, K0, .1], [.015, W0, .1], [.045, W0, dark ? .16 : .5], [.075, W0, 0], [.925, W0, 0], [.955, W0, dark ? .16 : .5], [.985, W0, .1], [1, K0, .1]].map((s) => stop(...s)).join("")}</linearGradient>` : "");
+    const lens = (x, y, r, k) => {
+      const i = r * (k || .56), a = i * .4;
+      return cc(x, y, r, 'fill="#131315" stroke="#2b2b30" stroke-width=".26"') + cc(x, y, r * .8, 'fill="#0b0b0d" stroke="#222227" stroke-width=".26"') + cc(x, y, i, `fill="${u("l")}" stroke="#26262c" stroke-width=".2"`) +
+        `<ellipse cx="${f1(x + a * .8)}" cy="${f1(y - a * .7)}" rx="${f1(a)}" ry="${f1(a * .72)}" fill="${glint[2]}" fill-opacity=".6" transform="rotate(38 ${f1(x + a * .8)} ${f1(y - a * .7)})"/>` + cc(x - a * .7, y + a * .75, a * .7, `fill="${glint[2]}" fill-opacity=".34"`) + cc(x + a * .1, y - a * .1, r * .05, 'fill="#fff" fill-opacity=".6"');
+    };
+    const box = (x0, y0, x1, y1, r, a) => rr(X + x0, Y + y0, x1 - x0, y1 - y0, r || Math.min(x1 - x0, y1 - y0) / 2, a);
+    const cast = (x0, y0, x1, y1, r) => box(x0 + .1, y0 + 1.7, x1 - .1, y1 + 2.1, r, `fill="${u("k")}"`);
+    const DRAW = {
+      metal: (a, b, e, f, r) => cast(a, b, e, f, r) + box(a, b, e, f, r, `fill="${u("r")}"`) + box(a + .28, b + .28, e - .28, f - .28, r && r - .28, `fill="${u("m")}"`),
+      band: (a, b) => `<path d="M${X} ${f1(Y + b)}h${W}v1.5h-${W}z" fill="${sh}" fill-opacity=".16"/><path d="M${X} ${f1(Y + a)}h${W}v${f1(b - a)}h-${W}z" fill="${u("s")}"/><path d="M${X} ${f1(Y + a + .15)}h${W}" stroke="${mix(metal, K0, .18)}" stroke-width=".3"/><path d="M${X} ${f1(Y + b - .15)}h${W}" stroke="${mix(metal, K0, .3)}" stroke-width=".3"/>`,
+      glass: (a, b, e, f, r) => (o.rim ? cast(a, b, e, f, r) + box(a, b, e, f, r, 'fill="#161617"') + box(a + .5, b + .5, e - .5, f - .5, r, 'fill="none" stroke="#8b8b8e" stroke-opacity=".75" stroke-width=".35"') + box(a + 1, b + 1, e - 1, f - 1, r, 'fill="#050506"') : box(a, b, e, f, r, `fill="${u("g")}"`)),
+      lens: (x, y, r, k) => lens(X + x, Y + y, r, k),
+      eye: (x, y, r) => cc(X + x, Y + y + 1.3, r * 1.13, `fill="${sh}" fill-opacity=".24"`) + cc(X + x, Y + y, r * 1.12, `fill="${u("r")}"`) + cc(X + x, Y + y, r * 1.02, 'fill="#0a0a0b"') + lens(X + x, Y + y, r * .8, .56),
+      tele: (x, y, w = 4.4, h = 5.8) => rr(X + x - w * .72, Y + y - h * .68, w * 1.44, h * 1.36, 1.7, 'fill="#101012" stroke="#26262b" stroke-width=".28"') + rr(X + x - w / 2, Y + y - h / 2, w, h, 1.3, `fill="${u("l")}"`) + `<path d="M${f1(X + x + w * .1)} ${f1(Y + y - h * .34)}l${f1(w * .26)} ${f1(h * .1)}v${f1(h * .24)}l-${f1(w * .32)}-${f1(h * .14)}z" fill="${glint[2]}" fill-opacity=".42"/>`,
+      mic: (x, y) => cc(X + x, Y + y, .42, 'fill="#59595c"'),
+      light: (x, y, r) => cc(X + x, Y + y, r, `fill="${u("w")}" stroke="#000" stroke-opacity=".16" stroke-width=".25"`),
+      dot: (x, y, r, col) => cc(X + x, Y + y, r, `fill="${col || "#151517"}" stroke="#000" stroke-opacity=".18" stroke-width=".25"`),
+    };
+    const mx = X + W / 2, my = Y + H / 2, pixel = /^Pixel\b/.test(d.name || ""), s = pixel ? (o.soft ? 5.6 : 6.6) : 0;
+    const deep = "#" + [1, 3, 5].map((i) => { const v = parseInt(back.substr(i, 2), 16); return Math.round(v * (1 - .36 * (1 - v / 255)) * .955).toString(16).padStart(2, "0"); }).join("");
+    const ink = o.mark === "chrome" ? `fill="${u("n")}"` : `fill="${o.mark === "metal" ? lit : deep}"`;
+    const at = (deg, r) => `${f1(mx + r * Math.cos(deg * Math.PI / 180))} ${f1(my + r * Math.sin(deg * Math.PI / 180))}`, n = s * .54;
+    const mark = pixel ? `<path d="M${at(-43, s)}A${s} ${s} 0 1 0 ${f1(mx + s)} ${f1(my + s * .14)}V${f1(my - s * .2)}H${f1(mx)}V${f1(my + s * .24)}H${f1(mx + n * .92)}A${f1(n)} ${f1(n)} 0 1 1 ${at(-43, n)}z" ${ink}/>`
+      : d.brand ? `<text x="${f1(mx)}" y="${f1(Y + H * .72)}" text-anchor="middle" font-family="Inter, sans-serif" font-style="normal" font-weight="600" font-size="5" letter-spacing=".35" fill="${dark ? W0 : mix(low, K0, .55)}" fill-opacity="${dark ? .34 : .42}">${esc(String(d.brand).slice(0, 14))}</text>` : "";
+    const key = (y, h) => rr(X - .5, Y + y, 1.4, h, .6, `fill="${lit}" stroke="${line}" stroke-width=".25"`), gap = (x, y, w, h) => `<path d="M${f1(x)} ${f1(y)}h${w}v${h}h-${w}z" fill="${mix(metal, "#808080", .5)}"/>`;
+    return `<svg class="ph-pic" viewBox="0 0 ${f1(W + 4)} ${f1(H + 4)}" style="--w:${f1(W + 4)}" aria-hidden="true"><defs>${defs}</defs>${key(H * .28, H * .078)}${key(H * .4, H * .136)}${o.soft ? rr(X, Y, W, H, R, `fill="${mix(back, K0, .16)}"`) + rr(X + .25, Y + .25, W - .5, H - .5, R - .25, `fill="${u("b")}"`) : rr(X, Y, W, H, R, `fill="${line}"`) + rr(X + .3, Y + .3, W - .6, H - .6, R - .3, `fill="${o.shiny ? lit : metal}"`) + (o.shiny ? "" : rr(X + .3, Y + .3, W - .6, H - .6, R - .3, `fill="none" stroke="${lit}" stroke-width=".3"`)) + `${gap(X + W * .37, Y, 1.3, 1)}${gap(X, Y + H * .165, 1, 1.3)}${gap(X + W - 1, Y + H * .165, 1, 1.3)}${gap(X, Y + H * .9, 1, 1.3)}${gap(X + W - 1, Y + H * .9, 1, 1.3)}${rr(X + 1, Y + 1, W - 2, H - 2, R - 1, `fill="${mix(back, K0, o.shiny ? .55 : .24)}"`)}${rr(X + 1.3, Y + 1.3, W - 2.6, H - 2.6, R - 1.3, `fill="${u("b")}"`)}`}` +
+      `${o.soft ? rr(X, Y, W, H, R, `fill="${u("e")}"`) : ""}` +
+      `${o.parts.map(([k, v]) => DRAW[k](...v)).join("")}${mark}</svg>`;
+  };
+  const front = (d) => {
+    const { w: W, h: H, corner: R } = lookOf(d), id = "pf" + ++pics, X = 2, b = 2.3;
+    return `<svg class="ph-pic ph-front" viewBox="0 0 ${f1(W + 4)} ${f1(H + 4)}" style="--w:${f1(W + 4)}" aria-hidden="true"><defs><clipPath id="${id}c">${rr(X + b, X + b, W - 2 * b, H - 2 * b, R - b + .4, "")}</clipPath>` +
+      `<radialGradient id="${id}a" cx=".5" cy=".62" r=".75"><stop offset="0" stop-color="#0f5a49"/><stop offset=".5" stop-color="#08241f"/><stop offset="1" stop-color="#040b0b"/></radialGradient><radialGradient id="${id}m" cx="1" cy="0" r=".8"><stop offset="0" stop-color="#ff4fd8" stop-opacity=".42"/><stop offset="1" stop-color="#ff4fd8" stop-opacity="0"/></radialGradient></defs>` +
+      `${rr(X, X, W, H, R, 'fill="#4a4f56"')}${rr(X + .5, X + .5, W - 1, H - 1, R - .5, 'fill="#050607"')}<g clip-path="url(#${id}c)">${rr(X, X, W, H, 0, `fill="url(#${id}a)"`)}${rr(X, X, W, H, 0, `fill="url(#${id}m)"`)}` +
+      `<g text-anchor="end" font-family="Orbitron, sans-serif" font-weight="700" font-size="${f1(W * .19)}" fill="#e9fff6"><text x="${f1(X + W * .9)}" y="${f1(X + H * .195)}">12</text><text x="${f1(X + W * .9)}" y="${f1(X + H * .28)}" fill="#35e3ff">30</text></g><image href="logo-mark.webp" x="${f1(X + W * .19)}" y="${f1(X + H * .36)}" width="${f1(W * .62)}" height="${f1(W * .62)}"/>` +
+      `${rr(X + W * .34, X + H - 6.4, W * .32, 1.1, .55, 'fill="#e9fff6" fill-opacity=".8"')}</g>${cc(X + W / 2, X + 8, 2.2, 'fill="#000"')}</svg>`;
+  };
+  /** The colours it came in, as buttons. The one you pick is remembered. */
+  const dots = (d) => {
+    const all = lookOf(d).colours, at = Math.min(colourOf.get(d), all.length - 1); if (all.length < 2) return "";
+    return `<div class="ph-dots" role="group" aria-label="Colour">${all.map((c, i) => `<button type="button" data-paint="${i}" data-of="${esc(d.codename)}" aria-pressed="${i === at}" title="${esc(c.name)}" aria-label="${esc(c.name || "Colour " + (i + 1))}" style="--c:${mix(c.top, c.low, .3)}"></button>`).join("")}<span>${esc(all[at].name)}</span></div>`;
+  };
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-paint]"), d = b && phone(b.dataset.of); if (!d) return;
+    const i = +b.dataset.paint; colourOf.set(d, i);
+    $$("[data-ph]").forEach((el) => { if (el.dataset.ph === d.codename) el.innerHTML = picture(d, i); });
+    $$("[data-paint]").forEach((x) => { if (x.dataset.of === d.codename) x.setAttribute("aria-pressed", String(+x.dataset.paint === i)); });
+    const said = $("span", b.parentElement); if (said) said.textContent = lookOf(d).colours[i].name;
+  });
+  // a handful of phones side by side, one per brand
+  $$("[data-mix]").forEach((el) => (el.innerHTML = [["Galaxy S24 Ultra", "column 4 79x162.3 corner:3.5 #f0e3b4-ddd0a0/d3c69a"], ["Xiaomi 14", "square 4 71.5x152.8 corner:12 #8fb79b-6a9478/a9c4b1"], ["Pixel 10", PIXELS.frankel], ["OnePlus 13", "circle 4 76.5x162.9 corner:9 #234689-0f2857/c6cad1"], ["Phone (2)", "duo 2 76.4x162.1 #f1f2f3-dcdee0/c9ccd0"]].map(([name, look]) => picture(tidy({ name, look, codename: "", brand: look.startsWith("duo") ? "Nothing" : "" }))).join("")));
+  const mine = { get: () => phone(keep.get("a3-phone")), set: (code) => keep.set("a3-phone", code) };
+  /** The phone this page is open on, when it's one we build for. Chrome on Android tells; others don't. */
+  const here = async () => {
+    let m = "";
+    try { if (navigator.userAgentData && navigator.userAgentData.mobile) m = (await navigator.userAgentData.getHighEntropyValues(["model"])).model || ""; } catch (e) {}
+    if (!m) m = (/Android [\d.]+;\s*(?:[a-z]{2}[-_][a-z]{2};\s*)?([^;)]+?)(?: Build\/|\)|;)/i.exec(navigator.userAgent) || [])[1] || "";
+    m = m.trim().toLowerCase(); await phones;
+    return (m && site.devices.find((d) => d.name.toLowerCase() === m || (d.ids || []).some((x) => x.toLowerCase() === m))) || null;
+  };
+  const href = { phone: (c) => `phone.html?device=${encodeURIComponent(c)}${otaQ}`, install: (c) => `install.html?device=${encodeURIComponent(c)}${otaQ}`, log: (c) => `changelog.html?device=${encodeURIComponent(c)}${otaQ}` };
+  const FIND_FROM = 18;
+  /** A search field over a list of phones: hides what doesn't match, and headings with nothing under them. */
+  const finder = (field, items, groups, none) => {
+    const go = () => {
+      const q = field.value.trim().toLowerCase().split(/\s+/).filter(Boolean); let n = 0;
+      items().forEach((el) => { const hit = q.every((w) => el.dataset.find.includes(w)); el.hidden = !hit; n += hit; });
+      groups(q.length > 0); if (none) none.hidden = n > 0;
+    };
+    field.addEventListener("input", go);
+  };
+  const findText = (d) => esc(`${d.name} ${d.codename} ${d.brand} ${(d.ids || []).join(" ")}`.toLowerCase());
+  const findBox = (id) => `<div class="find-row"><label class="find" for="${id}"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input type="search" id="${id}" placeholder="Find your phone" autocomplete="off" aria-label="Find your phone by name or codename"></label></div>`;
+  const apply = (d) => `maintain.html${d ? `?phone=${encodeURIComponent(d.codename)}` : ""}${otaQ ? (d ? otaQ : "?" + otaQ.slice(1)) : ""}`;
+  /** All phones as pictures, by series or brand. Each one is a link, so it also works in a new tab. */
+  const picker = (el, to, current) => {
+    const id = "find" + ++pics, of = (s) => site.devices.filter((d) => d.series === s);
+    el.innerHTML = (site.devices.length > FIND_FROM ? findBox(id) : "") + seriesOf().map((s) => `<div class="pk-series${of(s).length < 2 ? " one" : ""}" style="--n:${of(s).length}"><h3>${esc(s)}</h3><div class="pk-row">${of(s).map((d) =>
+      `<a class="pk" href="${esc(to(d.codename))}" data-pick="${esc(d.codename)}" data-find="${findText(d)}"${current === d.codename ? ' aria-current="true"' : ""}><i class="pk-stand" data-ph="${esc(d.codename)}">${picture(d)}</i><span><i class="pk-dot"></i>${esc(d.short)}</span></a>`).join("")}</div></div>`).join("") +
+      `<p class="pk-none" hidden>No phone by that name yet.</p><p class="pk-note"><span><i></i>Ready to download</span><a href="${apply()}">My phone isn't here</a></p>`;
+    if ($("#" + id, el)) finder($("#" + id, el), () => $$("[data-pick]", el), () => $$(".pk-series", el).forEach((g) => (g.hidden = !$(".pk:not([hidden])", g))), $(".pk-none", el));
+    $$("[data-pick]", el).forEach((a) => a.addEventListener("click", () => mine.set(a.dataset.pick)));
+    builds().then((all) => $$("[data-pick]", el).forEach((a) => {
+      const q = all[a.dataset.pick]; if (!q || q.state === "offline") return;
+      a.classList.add(q.state); a.title = q.state === "ready" ? "Ready to download" : "No build yet";
+      a.setAttribute("aria-label", `${phone(a.dataset.pick).name}, ${q.state === "ready" ? "ready to download" : "no build yet"}`);
+    }));
+  };
+
+  // ---- small helpers for builds and text files ----
+  const size = (b) => (b >= 1e9 ? (b / 1e9).toFixed(2) + " GB" : (b / 1e6).toFixed(0) + " MB");
+  const date = (t) => new Date(t * 1000).toLocaleDateString(undefined, { year: "numeric", month: "long", day: "numeric" });
+  const maker = (d, b) => (b && b.maintainer) || d.maintainer || "";
+  const group = (b) => (b && /^https?:/.test(b.telegram || "") ? b.telegram : site.links.telegram);
+  /** The little Markdown the flashing instructions use: headings, numbered steps, code blocks, links, bold. */
   const md = (src) => {
     const inline = (s) => esc(s).replace(/`([^`]+)`/g, "<code>$1</code>").replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>")
       .replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2" rel="noopener">$1</a>');
@@ -490,38 +514,8 @@ document.documentElement.classList.add("js");
     close();
     return html;
   };
-  const fmtSize = (b) => (b >= 1e9 ? (b / 1e9).toFixed(2) + " GB" : (b / 1e6).toFixed(0) + " MB");
-  const fmtDate = (t) => new Date(t * 1000).toLocaleDateString(undefined, { year: "numeric", month: "long", day: "numeric" });
-
-  const otaQ = otaBase ? "&ota=" + encodeURIComponent(otaBase) : "";
-  const installHref = (codename) => `install.html?device=${encodeURIComponent(codename)}${otaQ}`;
-  // Every phone's card is the same: Download now and IMGs (greyed out, with the reason, when there's
-  // nothing yet), then two panels, Flashing instructions and Changelog, each from that phone's own
-  // files in the OTA repo (instructions/<device>.md, changelogs/<device>.txt).
-  const btn = (href, label, cls, why) => href
-    ? `<a class="btn ${cls}" href="${esc(href)}">${label}</a>`
-    : `<span class="btn ${cls} off" aria-disabled="true" title="${esc(why)}">${label}</span>`;
-  const deviceBody = (d, b) => `
-      <div class="dev-meta">${b
-        ? `<span class="status ok">${esc(b.buildtype || "OFFICIAL")} &middot; v${esc(b.version)}</span>`
-        : `<span class="status none">No public build yet</span>`}
-        <span class="maint">Maintained by <b>${esc((b && b.maintainer) || d.maintainer || "TBA")}</b></span></div>
-      <div class="dl-box">
-        <div class="dl-buttons">
-          ${btn(b && b.download, "Download now", "primary", "No build yet")}
-          ${btn(b && b.recovery, "IMGs", "", b ? "No IMGs uploaded for this build" : "No build yet")}
-        </div>
-        ${b ? `<p class="dl-file">${esc(b.filename)}</p>
-        <p class="dl-meta">${fmtSize(b.size)} &middot; released ${fmtDate(b.timestamp)}</p>
-        ${b.sha256 || b.md5 ? `<p class="dl-hash"><span>${b.sha256 ? "SHA-256" : "MD5"}</span> <code>${esc(b.sha256 || b.md5)}</code>
-          <button class="copy" data-copy="${esc(b.sha256 || b.md5)}">copy</button></p>` : ""}`
-        : `<p class="dl-meta">Check back soon, or join the <a href="${esc(site.links.telegram)}">Telegram group</a> to hear when it lands.</p>`}
-        <p class="dl-imgs">IMGs: boot, init_boot, vendor_boot, dtbo and vendor_kernel_boot, release-signed, for flashing from stock or patching for root.</p>
-      </div>
-      <details class="dev-panel" data-panel="instructions"><summary>Flashing instructions</summary><div class="panel-body"><p class="muted">Loading&hellip;</p></div></details>
-      <details class="dev-panel" data-panel="changelog"><summary>Changelog</summary><div class="panel-body"><p class="muted">Loading&hellip;</p></div></details>`;
-  // the newest entry of a changelog file: its title, then its source / device / other lines
-  const newestEntry = (txt) => {
+  /** The newest entry of a changelog file: its title, then its source / device / other lines. */
+  const newest = (txt) => {
     const L = txt.replace(/\r/g, "").split("\n");
     let e = null, cur = "other";
     for (let i = 0; i < L.length; i++) {
@@ -533,112 +527,27 @@ document.documentElement.classList.add("js");
     return e;
   };
   const items = (lines) => `<ul>${lines.map((l) => `<li>${esc(l.replace(/^(--|•|-|\*)\s*/, ""))}</li>`).join("")}</ul>`;
-  const panels = {
-    async instructions(d) {
-      const r = await fetch(url("instructions", d.codename), { cache: "no-cache" }).catch(() => null);
-      const text = r && r.ok ? (await r.text()).trim() : "";
-      return (text ? md(text.replace(/^#\s+.*\n/, "")) : `<p class="muted">The maintainer hasn't posted flashing instructions for the ${esc(d.name)} yet.
-          Ask in the <a href="${esc(site.links.telegram)}">Telegram group</a> before flashing.</p>`) +
-        `<p class="panel-links"><a href="${installHref(d.codename)}">Open on its own page</a></p>`;
-    },
-    async changelog(d) {
-      const r = await fetch(url("changelog", d.codename), { cache: "no-cache" }).catch(() => null);
-      const e = r && r.ok ? newestEntry(await r.text()) : null;
-      const links = `<p class="panel-links"><a href="changelog.html?device=${encodeURIComponent(d.codename)}${otaQ}">Full device changelog</a>
-          <a href="changelog.html?view=source${otaQ}">Source changelog</a></p>`;
-      if (!e) return `<p class="muted">No release notes for the ${esc(d.name)} yet.</p>` + links;
-      const parts = e.head.split(" - ");
-      const date = parts[0], title = parts.slice(1).join(" - ");
-      return `<p class="panel-head"><b>${esc(title || e.head)}</b>${title ? ` <span class="muted">${esc(date)}</span>` : ""}</p>` +
-        (e.device.length ? `<h5>${esc(d.name)} changes</h5>${items(e.device)}`
-          : e.source.length ? `<p class="muted">No ${esc(d.name)}-only changes in this release.</p>` : "") +
-        (e.source.length ? `<h5>Source changes</h5>${items(e.source)}` : "") +
-        (e.other.length ? items(e.other) : "") + links;
-    },
+  const changes = async (d) => {
+    let e = null;
+    try { const t = await text(url("changelog", d.codename)); e = t ? newest(t) : null; } catch (x) { return `<p class="muted">Couldn't load the changelog. Try again in a moment.</p>`; }
+    const links = `<p class="panel-links"><a href="${href.log(d.codename)}">Every ${esc(d.name)} release</a><a href="changelog.html?view=source${otaQ}">Source changelog</a></p>`;
+    if (!e) return `<p class="muted">No release notes for the ${esc(d.name)} yet.</p>` + links;
+    const [day, ...rest] = e.head.split(" - "), title = rest.join(" - ");
+    return `<p class="panel-head"><b>${esc(title || e.head)}</b>${title ? ` <span class="muted">${esc(day)}</span>` : ""}</p>` +
+      (e.device.length ? `<h5>${esc(d.name)} changes</h5>${items(e.device)}` : e.source.length ? `<p class="muted">No ${esc(d.name)}-only changes in this release.</p>` : "") +
+      (e.source.length ? `<h5>Source changes</h5>${items(e.source)}` : "") + (e.other.length ? items(e.other) : "") + links;
   };
-  document.addEventListener("click", (e) => {
-    const b = e.target.closest("[data-copy]"); if (!b) return;
-    navigator.clipboard?.writeText(b.dataset.copy).then(() => { b.textContent = "copied"; setTimeout(() => (b.textContent = "copy"), 1500); });
-  });
+  const btn = (to, label, cls, why) => to ? `<a class="btn ${cls}" href="${esc(to)}">${label}</a>` : `<span class="btn ${cls} off" aria-disabled="true" title="${esc(why)}">${label}</span>`;
+  /** Download now and IMGs, then the file's name, size, date and checksum. */
+  const downloadBox = (d, b) => {
+    const sum = b.sha256 || b.md5;
+    return `<div class="dl-box"><div class="dl-buttons">${btn(b.download, "Download now", "primary", "No build yet")}${btn(b.recovery, "IMGs", "", "No IMGs uploaded for this build")}</div>
+      <p class="dl-file">${esc(b.filename)}</p><p class="dl-meta">${size(b.size)} &middot; released ${date(b.timestamp)}</p>
+      ${sum ? `<p class="dl-hash"><span>${b.sha256 ? "SHA-256" : "MD5"}</span> <code>${esc(sum)}</code> <button type="button" class="copy" data-copy="${esc(sum)}" data-done="copied">copy</button></p>` : ""}
+      <p class="dl-imgs">IMGs: the boot images that go with this build, for flashing from stock or patching for root.${b.recovery ? "" : ` This build has none on the site: ask ${esc(maker(d, b) || "the maintainer")} in <a href="${esc(group(b))}">Telegram</a>.`}</p></div>`;
+  };
 
-  // ---- install page: install.html?device=<codename> shows that phone's instructions ----
-  const ins = $("#install-body");
-  if (ins) {
-    const code = new URLSearchParams(location.search).get("device") || "";
-    const d = site.devices.find((x) => x.codename === code);
-    const title = $("#ins-title"), sub = $("#ins-sub");
-    if (!d) {
-      sub.textContent = "Pick your phone to see its flashing instructions.";
-      ins.innerHTML = `<div class="ins-pick">${site.devices.map((x) =>
-        `<a class="btn small" href="${installHref(x.codename)}">${esc(x.name)}</a>`).join("")}</div>`;
-    } else {
-      title.textContent = `Flashing the ${d.name}`;
-      document.title = `Flashing the ${d.name} - Alch3myOS`;
-      sub.innerHTML = `<span class="codename">${esc(d.codename)}</span> &middot; Maintained by <b>${esc(d.maintainer || "TBA")}</b>`;
-      const mr = await fetch(url("instructions", code), { cache: "no-cache" }).catch(() => null);
-      if (mr && mr.ok) ins.innerHTML = md((await mr.text()).replace(/^#\s+.*\n/, ""));  // the page has the title
-      else ins.innerHTML = `<p>The maintainer hasn't posted flashing instructions for the ${esc(d.name)} yet.
-        Ask in the <a href="${esc(site.links.telegram)}">Telegram group</a> before flashing.</p>`;
-      // the device's changelog, from the same OTA repo the maintainer publishes to
-      const cr = await fetch(url("changelog", code), { cache: "no-cache" }).catch(() => null);
-      const ctext = cr && cr.ok ? (await cr.text()).trim() : "";
-      if (ctext) {
-        const box = document.createElement("div");
-        box.className = "card ins-card";
-        box.style.marginTop = "24px";
-        box.innerHTML = `<h4>Changelog</h4><pre class="changelog"></pre>
-          <p class="cl-links"><a href="changelog.html?device=${encodeURIComponent(code)}">Device changelog</a>
-            <a href="changelog.html?view=source">Source changelog</a></p>`;
-        $("pre", box).textContent = ctext;
-        ins.closest(".ins-card").after(box);
-      }
-    }
-    reveal(document.body);
-    return;
-  }
-
-  // ---- downloads ----
-  const list = $("#device-list");
-  if (!list) return;
-  // Grouped by series (Pixel 11, 10, 9, 8), each with a jump link at the top.
-  const seriesOf = (d) => d.series || "Devices";
-  const seriesList = [...new Set(site.devices.map(seriesOf))];
-  const slug = (s) => "series-" + s.toLowerCase().replace(/[^a-z0-9]+/g, "-");
-  const jump = $(".series-jump");
-  if (jump && seriesList.length > 1) {
-    jump.innerHTML = seriesList.map((s) => `<a href="#${slug(s)}">${esc(s)} series</a>`).join("");
-  }
-  list.innerHTML = seriesList.map((s) => `
-    <h3 class="series-title reveal" id="${slug(s)}">${esc(s)} series</h3>` +
-    site.devices.filter((d) => seriesOf(d) === s).map((d) => `
-    <article class="card device reveal" id="${esc(d.codename)}">
-      <div class="top"><h3>${esc(d.name)}</h3><span class="codename">${esc(d.codename)}</span></div>
-      <div class="body"><p>Loading latest build&hellip;</p></div>
-    </article>`).join("")).join("");
-  reveal(list);
-  // downloads.html#grizzly (the Telegram post's Download button) opens on that phone's card: its
-  // download, IMGs, flashing instructions and changelog. The cards are drawn here, after the page
-  // loaded, so the browser can't jump to them by itself.
-  const picked = (() => { try { return document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch (e) { return null; } })();
-  const toPicked = () => picked && picked.scrollIntoView({ block: "start", behavior: "auto" });
-  if (picked && picked.classList.contains("device")) { picked.classList.add("in", "picked"); toPicked(); }
-
-  await Promise.all(site.devices.map(async (d) => {
-    const body = $(`#${CSS.escape(d.codename)} .body`, list);
-    let build = null;
-    try { const r = await fetch(url("builds", d.codename), { cache: "no-cache" }); if (r.ok) build = ((await r.json()).response || [])[0] || null; }
-    catch (e) { /* offline or no file yet */ }
-    body.innerHTML = deviceBody(d, build);
-    // each panel loads the first time it's opened
-    $$(".dev-panel", body).forEach((p) => p.addEventListener("toggle", async function once() {
-      if (!p.open) return;
-      p.removeEventListener("toggle", once);
-      const out = $(".panel-body", p);
-      try { out.innerHTML = await panels[p.dataset.panel](d); }
-      catch (e) { out.innerHTML = `<p class="muted">Couldn't load this. Try again in a moment.</p>`; }
-    }));
-  }));
-  if (picked && picked.classList.contains("device")) toPicked();   // again, now the cards above have their size
+  return { $, $$, esc, calm, site, params, keep, reveal, copy, otaBase, otaQ, url, text, build, builds, phones, phone, brandOf, tidy, seriesOf, seriesName, picture, front, lookOf, dots, SHAPES, apply, finder, findBox, findText, FIND_FROM, mine, here, href, picker, size, date, maker, group, md, changes, btn, downloadBox };
 })();
 </script>
 </body>
