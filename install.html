@@ -617,7 +617,8 @@ const A3 = (() => {
     return out;
   };
   const block = (lines, plain) => `<div class="cmd"${plain ? "" : " data-cmd"}><pre><code>${esc(lines.join("\n"))}</code></pre><button type="button" class="btn small" data-copy="${esc(lines.join("\n"))}">Copy</button></div>`;
-  const mineSteps = own.trim() ? written(own).filter((g) => g.steps.length || g.intro) : [], groups = mineSteps.some((g) => g.steps.length) ? mineSteps : standard, theirs = groups === mineSteps;
+  const steps = b ? own.replace(new RegExp(`[A-Za-z0-9]+-\\d+(?:\\.\\d+)+-${d.codename}-[A-Za-z0-9]+-\\d{8}(?:-\\d{4,6})?\\.zip`, "g"), rom) : own;
+  const mineSteps = steps.trim() ? written(steps).filter((g) => g.steps.length || g.intro) : [], groups = mineSteps.some((g) => g.steps.length) ? mineSteps : standard, theirs = groups === mineSteps;
 
   box.innerHTML = `${theirs ? "" : `<p class="note">${pixel ? `<strong>These are the standard steps for every Pixel.</strong> ${esc(who || "The maintainer")} hasn't written any for the ${esc(d.name)} alone. If something looks different on your phone, stop and ask in ${group}.` : `<strong>The steps for the ${esc(d.name)} aren't here yet.</strong> Below is what's the same on every phone. ${esc(who || "The maintainer")} can tell you the rest in ${group}.`}</p>`}
     <div class="ins-bar"><div class="cl-views" role="group" aria-label="What do you want to do?">${groups.map((g, k) => `<button type="button" data-tab="${k}">${esc(/clean/i.test(g.name) ? "First time" : /updat/i.test(g.name) ? "Update" : g.name)}</button>`).join("")}</div>
